@@ -53,7 +53,14 @@ export function LandingPage() {
         </Link>
         <nav aria-label="Explore Creators.app">
           {features.map((feature) => (
-            <a key={feature.id} href={'#' + feature.id}>
+            <a
+              key={feature.id}
+              href={'#' + feature.id}
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById(feature.id)?.scrollIntoView();
+              }}
+            >
               {feature.title}
             </a>
           ))}
@@ -79,7 +86,14 @@ export function LandingPage() {
           <Link className="landing-primary" to="/login?intent=join">
             Get Started
           </Link>
-          <a className="landing-secondary" href="#features">
+          <a
+            className="landing-secondary"
+            href="#features"
+            onClick={(e) => {
+              e.preventDefault();
+              document.getElementById('features')?.scrollIntoView();
+            }}
+          >
             Learn More
           </a>
         </div>
@@ -91,7 +105,7 @@ export function LandingPage() {
         </div>
         <div className="landing-cover">
           <div className="landing-profile">
-            <img src="/images/creator.webp" alt="" />
+            <img src={import.meta.env.BASE_URL + 'images/creator.webp'} alt="" />
             <h2>
               Maya Chen <BadgeCheck size={22} fill="#593bf6" color="white" />
             </h2>

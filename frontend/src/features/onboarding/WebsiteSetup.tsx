@@ -40,7 +40,11 @@ function SitePreview({ color, font }: typeof defaults) {
         <div className="preview-columns">
           <div>
             <div className="preview-bio">
-              <img className="preview-cover" src="/images/yoga.webp" alt="" />
+              <img
+                className="preview-cover"
+                src={import.meta.env.BASE_URL + 'images/yoga.webp'}
+                alt=""
+              />
               <img className="preview-avatar" src={profile.photo} alt="" />
               <strong>
                 {profile.firstName} {profile.lastName} <BadgeCheck size={11} />
@@ -58,11 +62,11 @@ function SitePreview({ color, font }: typeof defaults) {
               <b>Highlights</b>
               <div>
                 {[
-                  ['Yoga', '/images/yoga.webp'],
-                  ['Recipes', '/images/coffee.webp'],
-                  ['Studio', '/images/studio.webp'],
+                  ['Yoga', import.meta.env.BASE_URL + 'images/yoga.webp'],
+                  ['Recipes', import.meta.env.BASE_URL + 'images/coffee.webp'],
+                  ['Studio', import.meta.env.BASE_URL + 'images/studio.webp'],
                   ['Q&A', profile.photo],
-                  ['Travel', '/images/yoga.webp'],
+                  ['Travel', import.meta.env.BASE_URL + 'images/yoga.webp'],
                 ].map(([label, image]) => (
                   <span key={label}>
                     <img src={image} alt="" />
@@ -83,9 +87,9 @@ function SitePreview({ color, font }: typeof defaults) {
               <Pin size={10} /> Pinned · 1h ago
             </small>
             <div className="preview-photos">
-              <img src="/images/studio.webp" alt="" />
-              <img src="/images/coffee.webp" alt="" />
-              <img src="/images/yoga.webp" alt="" />
+              <img src={import.meta.env.BASE_URL + 'images/studio.webp'} alt="" />
+              <img src={import.meta.env.BASE_URL + 'images/coffee.webp'} alt="" />
+              <img src={import.meta.env.BASE_URL + 'images/yoga.webp'} alt="" />
               <img src={profile.photo} alt="" />
               <span>+3</span>
             </div>
@@ -99,9 +103,9 @@ function SitePreview({ color, font }: typeof defaults) {
             </p>
             <small>5h ago</small>
             <div className="preview-photos">
-              <img src="/images/yoga.webp" alt="" />
-              <img src="/images/studio.webp" alt="" />
-              <img src="/images/coffee.webp" alt="" />
+              <img src={import.meta.env.BASE_URL + 'images/yoga.webp'} alt="" />
+              <img src={import.meta.env.BASE_URL + 'images/studio.webp'} alt="" />
+              <img src={import.meta.env.BASE_URL + 'images/coffee.webp'} alt="" />
             </div>
             <p>Studio shoot</p>
           </div>

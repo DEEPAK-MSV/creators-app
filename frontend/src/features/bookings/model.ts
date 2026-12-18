@@ -29,7 +29,10 @@ export function sampleBookings(now: number): Booking[] {
       message,
       photo:
         group === 'Fans'
-          ? '/images/' + name.split(' ')[0].toLowerCase() + '.webp'
+          ? import.meta.env.BASE_URL +
+            'images/' +
+            name.split(' ')[0].toLowerCase() +
+            '.webp'
           : undefined,
     };
   }

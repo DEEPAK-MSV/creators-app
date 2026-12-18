@@ -106,7 +106,9 @@ export default function ProfileSetup() {
             <button
               type="button"
               className="sample-photo-button"
-              onClick={() => setSource('/images/creator.webp')}
+              onClick={() =>
+                setSource(import.meta.env.BASE_URL + 'images/creator.webp')
+              }
             >
               Use sample photo
             </button>
