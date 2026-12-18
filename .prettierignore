@@ -1,0 +1,5 @@
+**/package-lock.json
+**/dist/
+**/.venv/
+**/serviceAccountKey*.json
+**/*-firebase-adminsdk-*.json

@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: creators-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: creators
+      POSTGRES_USER: creators
+      POSTGRES_PASSWORD: creators_dev_password
+    ports:
+      - '5432:5432'
+    volumes:
+      - creators_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U creators -d creators']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  creators_pgdata:

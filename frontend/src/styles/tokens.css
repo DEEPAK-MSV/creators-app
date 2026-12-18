@@ -1,0 +1,18 @@
+:root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #19191f;
+  --muted: #696a7c;
+  --line: #e1e1e9;
+  --paper: #fff;
+  --canvas: #f5f6fa;
+  --accent: #d6f06b;
+  --accent-dark: #25291a;
+  --danger: #da4145;
+  --radius: 14px;
+  --shadow: 0 12px 44px #1111271f;
+  color: var(--ink);
+  background: var(--paper);
+}

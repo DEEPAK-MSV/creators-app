@@ -1,0 +1,249 @@
+.creator-landing {
+  min-height: 100vh;
+  background: #fafafa;
+  color: #1a191f;
+}
+.landing-header,
+.landing-header nav,
+.landing-account,
+.landing-hero div,
+.landing-brand,
+.landing-profile h2,
+.landing-call {
+  display: flex;
+  align-items: center;
+}
+.landing-header {
+  min-height: 66px;
+  padding: 12px clamp(16px, 3vw, 48px);
+  justify-content: space-between;
+  background: #f5f5f5;
+  font-size: 14px;
+  font-weight: 500;
+}
+.landing-brand {
+  gap: 9px;
+  font-size: 20px;
+  letter-spacing: -0.05em;
+  font-weight: 700;
+}
+.landing-brand::before {
+  content: '';
+  background: var(--ink);
+  width: 26px;
+  aspect-ratio: 1;
+  border-radius: 7px;
+}
+.landing-header nav {
+  gap: 30px;
+  color: #5b5a63;
+}
+.landing-header nav a:hover,
+.landing-account a:first-child:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.landing-account {
+  gap: 22px;
+}
+.landing-primary,
+.landing-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.landing-primary {
+  color: white;
+  background: var(--ink);
+}
+.landing-primary:hover {
+  background: #35343e;
+}
+.landing-secondary {
+  background: white;
+  border: 1px solid #c5c5cc;
+}
+.landing-secondary:hover {
+  background: #f2f2f5;
+}
+.landing-account .landing-primary {
+  min-height: 36px;
+  padding: 0 17px;
+}
+.landing-hero {
+  text-align: center;
+  padding: clamp(50px, 9vh, 96px) 16px 32px;
+}
+.landing-hero > span {
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.13em;
+  color: #696875;
+  font-weight: 600;
+}
+.landing-hero h1 {
+  font-size: clamp(38px, 4vw, 60px);
+  letter-spacing: -0.055em;
+  line-height: 1.06;
+  margin: 20px 0;
+}
+.landing-hero p {
+  max-width: 540px;
+  margin: auto;
+  line-height: 1.5;
+  font-size: clamp(16px, 1.4vw, 18px);
+  color: #64636f;
+  text-wrap: balance;
+}
+.landing-hero div {
+  gap: 12px;
+  justify-content: center;
+  margin-top: 22px;
+}
+.landing-preview,
+.landing-features {
+  width: min(1000px, 92%);
+  margin: auto;
+}
+.landing-preview {
+  overflow: hidden;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 16px 46px #2c203012;
+  border: 1px solid var(--line);
+}
+.landing-preview-bar {
+  position: relative;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: #595a64;
+  line-height: 42px;
+}
+.landing-preview-bar span {
+  position: absolute;
+  left: 18px;
+  color: #d1d1d8;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+.landing-cover {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4%;
+  min-height: clamp(345px, 38vw, 428px);
+  background:
+    linear-gradient(70deg, #1b112799, transparent 65%),
+    url('/images/yoga.webp') 50% 54% / cover;
+}
+.landing-profile {
+  color: white;
+}
+.landing-profile img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+.landing-profile h2 {
+  font-size: 30px;
+  letter-spacing: -0.04em;
+  gap: 8px;
+  margin: 4px 0;
+}
+.landing-call {
+  align-self: flex-end;
+  background: white;
+  padding: 18px 22px;
+  border-radius: 16px;
+  gap: 14px;
+  font-size: 15px;
+}
+.landing-call span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 4px;
+}
+.landing-features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  padding: 70px 0 100px;
+}
+.landing-features h2 {
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  margin: 14px 0 8px;
+}
+.landing-features p {
+  font-size: 15px;
+  color: #64636f;
+  line-height: 1.6;
+}
+.landing-features article:target h2 {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+@media (max-width: 930px) {
+  .landing-header nav {
+    display: none;
+  }
+  .landing-features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 620px) {
+  .landing-header {
+    font-size: 13px;
+    padding: 12px;
+  }
+  .landing-brand {
+    gap: 5px;
+    font-size: 16px;
+  }
+  .landing-brand::before {
+    width: 20px;
+    border-radius: 5px;
+  }
+  .landing-account {
+    gap: 12px;
+  }
+  .landing-account .landing-primary {
+    font-size: 12px;
+    padding: 0 10px;
+  }
+  .landing-call {
+    display: none;
+  }
+  .landing-profile h2 {
+    font-size: 24px;
+  }
+  .landing-profile img {
+    width: 60px;
+    height: 60px;
+  }
+  .landing-cover {
+    padding: 24px;
+    align-items: flex-end;
+  }
+  .landing-features {
+    grid-template-columns: 1fr;
+    padding: 48px 16px;
+  }
+}
+@media (max-width: 355px) {
+  .landing-brand::before {
+    display: none;
+  }
+  .landing-hero h1 {
+    font-size: 33px;
+  }
+}
